@@ -1,6 +1,6 @@
 {
-  "code": 15,
-  "name": "1.14",
-  "file": "Reelette-1.14.apk",
-  "notes": "Neu: „Für heute sperren“ direkt in der Lobby. Zwei Klicks, dann sind bis 4 Uhr alle Spiele zu, auch mit Spielgeld. Dein Guthaben bleibt und du kannst es weiter verschauen. Außerdem kannst du jetzt 120 oder 300 Minuten mit in den nächsten Tag nehmen, oder alles. Eine höhere Mitnahme gilt erst ab dem nächsten Wechsel um 4 Uhr."
+  "code": 16,
+  "name": "1.15",
+  "file": "Reelette-1.15.apk",
+  "notes": "Wie viel Rest du in den nächsten Tag mitnimmst, gilt jetzt sofort, also schon beim nächsten Wechsel um 4 Uhr. Hast du die Mitnahme in 1.14 schon erhöht, zählt sie nach dem Update direkt."
 }
