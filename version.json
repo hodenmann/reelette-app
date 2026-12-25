@@ -1,6 +1,6 @@
 {
-  "code": 19,
-  "name": "1.18",
-  "file": "Reelette-1.18.apk",
-  "notes": "Gewinnt bei mehreren Feldern nur ein Teil Freispiele, kommen genau diese Felder groß nach vorn, danach sind alle wieder da. Und an allen Automaten bleibt der Zähler oben rechts stehen, bis die Runde samt Freispielen vorbei ist: Dann zählt der ganze Gewinn auf einmal hoch."
+  "code": 20,
+  "name": "1.19",
+  "file": "Reelette-1.19.apk",
+  "notes": "Neuer Automat Vegas Vito: Joker rutschen auf und zählen hoch, Leuchtfelder vervielfachen, dazu Würfel-Dreh und Freispiele. Spielgeld füllt sich von selbst wieder auf, wenn es leer ist. In den Einstellungen kannst du das abschalten und für Spielgeld zwischen Zeit und Geld (Spiel-Euro) wählen."
 }
