@@ -1,6 +1,6 @@
 {
-  "code": 24,
-  "name": "1.23",
-  "file": "Reelette-1.23.apk",
-  "notes": "Neu: das Leaderboard. Es zeigt für alle Spieler den höchsten Gewinn in einer Runde, einmal für echte Zeit und einmal für Spielgeld, umschaltbar zwischen Euro und Zeit. Mitmachen ist freiwillig: Trag dort einfach einen Namen ein. Behoben: Der Timer merkt sich jetzt für jede App eine eigene Position."
+  "code": 25,
+  "name": "1.24",
+  "file": "Reelette-1.24.apk",
+  "notes": "Eine verstellte Uhr bringt auch nach einem Neustart ohne Internet keinen neuen Tag mehr. Sehr hohe Gewinne bei Roulette und Blackjack werden richtig ausgezahlt. Das Leaderboard zeigt die Liste auch, wenn das Hochladen gerade nicht geht, und sagt ehrlich, wenn sich ein alter Eintrag nicht löschen lässt."
 }
