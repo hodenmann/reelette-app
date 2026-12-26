@@ -1,6 +1,6 @@
 {
-  "code": 23,
-  "name": "1.22",
-  "file": "Reelette-1.22.apk",
-  "notes": "Der Timer in gesperrten Apps hat jetzt sechs Designs, dazu wählbare Größe und Deckkraft. Du kannst ihn direkt in Instagram oder einer anderen gesperrten App mit dem Finger dorthin ziehen, wo du ihn haben willst. Alles unter Einstellungen → Timer. Im Upgrader sind die Haken und Kreuze an den Uhren weg."
+  "code": 24,
+  "name": "1.23",
+  "file": "Reelette-1.23.apk",
+  "notes": "Neu: das Leaderboard. Es zeigt für alle Spieler den höchsten Gewinn in einer Runde, einmal für echte Zeit und einmal für Spielgeld, umschaltbar zwischen Euro und Zeit. Mitmachen ist freiwillig: Trag dort einfach einen Namen ein. Behoben: Der Timer merkt sich jetzt für jede App eine eigene Position."
 }
