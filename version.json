@@ -1,6 +1,6 @@
 {
-  "code": 32,
-  "name": "1.31",
-  "file": "Reelette-1.31.apk",
-  "notes": "Instagram: Der Timer soll nicht mehr im normalen Feed auftauchen, wenn nur Reels zählen. Vor dem Start sieht Reelette jetzt zweimal hin, damit Screenshots ihn nicht auslösen. Die Erkennungsprüfung zeigt, woran zuletzt ein Reel erkannt wurde."
+  "code": 33,
+  "name": "1.32",
+  "file": "Reelette-1.32.apk",
+  "notes": "Instagram: Gehst du von Reels zurück in den Feed, soll der Timer verschwinden. Bisher blieb er manchmal stehen, weil Instagram die Reels im Hintergrund offen lässt. Reelette achtet jetzt darauf, was vorn liegt und wo du zuletzt gewischt oder getippt hast."
 }
